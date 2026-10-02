@@ -1,0 +1,1 @@
+from src.edge_bot.pipeline.rag_pipeline import ask_question

@@ -1,0 +1,58 @@
+{
+  "b613a5c68d482cc86b539890e51806174505a54955654ed8c0c9a3ee32f5e585": {
+    "file_name": "Fixed Penalty Guidance - GOV.UK.pdf",
+    "file_path": "D:\\Projects\\other_projects\\Edge_UK_Rules_Assistant\\artifacts\\Fixed Penalty Guidance - GOV.UK.pdf",
+    "status": "success",
+    "chunks": 18,
+    "ingested_at": 1790920966.1686919
+  },
+  "f4e5bd1c0d28cb175eeab0f18d36c732142efe84f9b4eb02a1b9123a4148ef09": {
+    "file_name": "Parking fines and penalty charge notices_ Paying a ticket - GOV.UK.pdf",
+    "file_path": "/mnt/d/Projects/other_projects/Edge_UK_Rules_Assistant/artifacts/Parking fines and penalty charge notices_ Paying a ticket - GOV.UK.pdf",
+    "status": "success",
+    "chunks": 21,
+    "ingested_at": 1790921016.2780323
+  },
+  "fae037b0e868ed8041a9240d486d27d2644a76a472e2efd15b4f081945e9ac93": {
+    "file_name": "Parking.pdf",
+    "file_path": "D:\\Projects\\other_projects\\Edge_UK_Rules_Assistant\\artifacts\\Parking.pdf",
+    "status": "success",
+    "chunks": 84,
+    "ingested_at": 1790921179.3329172
+  },
+  "4ff4bbc0ffeb12ae0a536ed84598b7a2fe282cafe6b0f00bcbf33b7d30a32d4a": {
+    "file_name": "E03033999_-_HC_246_-_Immigration_Rules_Changes__Web_Accessible_.pdf",
+    "file_path": "D:\\Projects\\other_projects\\Edge_UK_Rules_Assistant\\artifacts\\E03033999_-_HC_246_-_Immigration_Rules_Changes__Web_Accessible_.pdf",
+    "status": "success",
+    "chunks": 123,
+    "ingested_at": 1790920527.775945
+  },
+  "b948be5d27ed4fe1bf2e8e27a497e1b4af02d0a2dad9bfc924c46a4c290e5018": {
+    "file_name": "E03247522_-_HC_334_-_Immigration_Rules_Changes__Web_Accessible_.pdf",
+    "file_path": "D:\\Projects\\other_projects\\Edge_UK_Rules_Assistant\\artifacts\\E03247522_-_HC_334_-_Immigration_Rules_Changes__Web_Accessible_.pdf",
+    "status": "success",
+    "chunks": 140,
+    "ingested_at": 1790920673.873018
+  },
+  "2fc31ac0cdd932f25cec08b2ebeb4c5ad5d5d0ece33148ee60c3fe1175e319b9": {
+    "file_name": "E03502890_-_HC_1491_-_Immigration_Rules_Changes__Web_Accessible_.pdf",
+    "file_path": "D:\\Projects\\other_projects\\Edge_UK_Rules_Assistant\\artifacts\\E03502890_-_HC_1491_-_Immigration_Rules_Changes__Web_Accessible_.pdf",
+    "status": "success",
+    "chunks": 55,
+    "ingested_at": 1790920724.3213603
+  },
+  "c4f7020814c7eb94f4328a21b3578da8fe0621239309b045a4b86e65de92d800": {
+    "file_name": "E03632547__HC_259__-_Immigration_Rules_Changes__Web_Accessible_.pdf",
+    "file_path": "D:\\Projects\\other_projects\\Edge_UK_Rules_Assistant\\artifacts\\E03632547__HC_259__-_Immigration_Rules_Changes__Web_Accessible_.pdf",
+    "status": "success",
+    "chunks": 103,
+    "ingested_at": 1790920826.7258
+  },
+  "7141f82e8682deff322d286dd229f9e6cd168ed9ef49bd8b904c9d015254deab": {
+    "file_name": "E03678010__HC_584__-_Immigration_Rules_Changes__Web_Accessible_.pdf",
+    "file_path": "D:\\Projects\\other_projects\\Edge_UK_Rules_Assistant\\artifacts\\E03678010__HC_584__-_Immigration_Rules_Changes__Web_Accessible_.pdf",
+    "status": "success",
+    "chunks": 72,
+    "ingested_at": 1790920886.5297396
+  }
+}
